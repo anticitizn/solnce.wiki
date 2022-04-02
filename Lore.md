@@ -1,4 +1,4 @@
 # Title title title
 
-- [ ] **Guten tag**
+- [x] **Guten tag**
 - [ ] *yes*
