@@ -11,7 +11,7 @@
 * **Tiedemann-Fourier drive** (Efficient and economical propulsion for transport within the solar system)
 
 # Factions
-* EU
+* [EU](https://docs.google.com/document/d/1Bni5n_DfyA0l0YZ2oZfruVQmIWlJNZkeaEqebmziXX8/edit?usp=sharing)
 * USA
 * Chinese Bloc
 
