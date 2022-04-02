@@ -12,7 +12,7 @@
 
 # Factions
 * [EU](https://docs.google.com/document/d/1Bni5n_DfyA0l0YZ2oZfruVQmIWlJNZkeaEqebmziXX8/edit?usp=sharing)
-* USA
+* [USA](https://docs.google.com/document/d/15HX-cWPXvsuQIiZ8P4IppMM84VwgIWshzpJk-vfYcCw/edit?usp=sharing)
 * Chinese Bloc
 
 # Companies
