@@ -8,7 +8,7 @@
 # Factions
 * [EU](https://docs.google.com/document/d/1Bni5n_DfyA0l0YZ2oZfruVQmIWlJNZkeaEqebmziXX8/edit?usp=sharing)
 * [USA](https://docs.google.com/document/d/15HX-cWPXvsuQIiZ8P4IppMM84VwgIWshzpJk-vfYcCw/edit?usp=sharing)
-* Chinese Bloc
+* [China](https://docs.google.com/document/d/1-2L0pSGZN5z53g6F_WwjGE9vyXHoRsc8np39GlOHUH8/edit?usp=sharing)
 
 # Companies
 * x
