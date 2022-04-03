@@ -1,8 +1,3 @@
-# Title title title
-
-- [x] **Guten tag**
-- [ ] *yes*
-
 # Technologies
 * Fusion power
 * (Basic) cybernetic implants
